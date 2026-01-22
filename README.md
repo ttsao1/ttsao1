@@ -2,7 +2,7 @@
 
 ## Cytometry in R 
 
-Favorite Fluorophore: 
+Favorite Fluorophore: BUV395
 
 Previous Coding Experience: Copying scripts and getting scared and confused by the errors
 
